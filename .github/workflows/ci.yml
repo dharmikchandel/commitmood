@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   checks:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, tarvis]
     steps:
       - name: Check out source
         uses: actions/checkout@v4
